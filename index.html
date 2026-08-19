@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aventura Global - Agencia de viajes con paquetes turísticos a los destinos más espectaculares del mundo.">
+    <title>Aventura Global | Agencia de Viajes</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== ENCABEZADO Y NAVEGACIÓN ===== -->
+    <header class="cabecera">
+        <div class="contenedor barra">
+            <a href="#inicio" class="logo">
+                <img src="img/logo.png" alt="Logo de Aventura Global" class="logo-icono">
+                <span class="logo-texto">Aventura <strong>Global</strong></span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-hidden="true">
+            <label for="menu-toggle" class="menu-boton" aria-label="Abrir o cerrar menú">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav class="navegacion" aria-label="Menú principal">
+                <ul class="menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#destinos">Destinos</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#resenas">Reseñas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== INICIO: CARRUSEL / SLIDER ===== -->
+        <section id="inicio" class="hero">
+            <div class="hero-texto">
+                <h1>Aventura Global</h1>
+                <p class="hero-slogan"><span class="typewriter" aria-label="Aventúrate, explora, descubre y sueña"></span> y crea recuerdos inolvidables.</p>
+                <a href="#destinos" class="btn btn-primario">Ver paquetes turísticos</a>
+            </div>
+
+            <div class="slider">
+                <div class="slides">
+                    <div class="slide">
+                        <img src="img/slider-1.jpg" alt="Playa tropical con aguas turquesas">
+                        <div class="slide-texto">
+                            <h2>Playas de ensueño</h2>
+                            <p>Relájate en las mejores playas del Caribe.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="img/slider-2.jpg" alt="Montañas nevadas y senderos de alta montaña">
+                        <div class="slide-texto">
+                            <h2>Aventura en la montaña</h2>
+                            <p>Recorre senderos y cumbres espectaculares.</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="img/slider-3.jpg" alt="Ciudad moderna iluminada de noche">
+                        <div class="slide-texto">
+                            <h2>Ciudades con historia</h2>
+                            <p>Descubre la magia de las grandes capitales del mundo.</p>
+                        </div>
+                    </div>
+                    <!-- Copia de la primera diapositiva para que el carrusel cierre en bucle -->
+                    <div class="slide">
+                        <img src="img/slider-1.jpg" alt="Playa tropical con aguas turquesas">
+                        <div class="slide-texto">
+                            <h2>Playas de ensueño</h2>
+                            <p>Relájate en las mejores playas del Caribe.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== DESTINOS / PAQUETES ===== -->
+        <section id="destinos" class="seccion">
+            <div class="contenedor">
+                <h2>Paquetes Turísticos</h2>
+                <p class="subtitulo">Elige el viaje perfecto: todo incluido, con los mejores precios y acompañamiento 24/7.</p>
+
+                <div class="tarjetas">
+
+                    <article class="tarjeta">
+                        <img src="img/paquete-1.jpg" alt="Paraíso caribeño en Cartagena">
+                        <div class="tarjeta-cuerpo">
+                            <h3>Paraíso Caribeño</h3>
+                            <p class="tarjeta-descripcion">Cinco días de sol, arena y mar en Cartagena de Indias. Incluye recorrido por la ciudad amurallada y paseo en barco por las Islas del Rosario.</p>
+                            <ul class="tarjeta-info">
+                                <li><strong>Duración:</strong> 5 días / 4 noches</li>
+                                <li><strong>Incluye:</strong> vuelos, hotel 5 estrellas y desayunos</li>
+                            </ul>
+                            <div class="tarjeta-pie">
+                                <span class="precio">US$ 899</span>
+                                <a href="#contacto" class="btn btn-secundario">Reservar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <img src="img/paquete-2.jpg" alt="Aventura andina en Machu Picchu">
+                        <div class="tarjeta-cuerpo">
+                            <h3>Aventura Andina</h3>
+                            <p class="tarjeta-descripcion">Vive la magia de Cusco y Machu Picchu. Sube en tren panorámico a la ciudadela inca y recorre el Valle Sagrado con guías expertos.</p>
+                            <ul class="tarjeta-info">
+                                <li><strong>Duración:</strong> 6 días / 5 noches</li>
+                                <li><strong>Incluye:</strong> tren, entradas, hotel y guía bilingüe</li>
+                            </ul>
+                            <div class="tarjeta-pie">
+                                <span class="precio">US$ 1.150</span>
+                                <a href="#contacto" class="btn btn-secundario">Reservar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta">
+                        <img src="img/paquete-3.jpg" alt="Europa clásica en París, Roma y Barcelona">
+                        <div class="tarjeta-cuerpo">
+                            <h3>Europa Clásica</h3>
+                            <p class="tarjeta-descripcion">Tres capitales en un solo viaje: París, Roma y Barcelona. Tours guiados, traslados y hoteles céntricos de 4 estrellas incluidos.</p>
+                            <ul class="tarjeta-info">
+                                <li><strong>Duración:</strong> 12 días / 11 noches</li>
+                                <li><strong>Incluye:</strong> vuelos, hoteles 4 estrellas y tours guiados</li>
+                            </ul>
+                            <div class="tarjeta-pie">
+                                <span class="precio">US$ 2.490</span>
+                                <a href="#contacto" class="btn btn-secundario">Reservar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== GALERÍA ===== -->
+        <section id="galeria" class="seccion seccion-alt">
+            <div class="contenedor">
+                <h2>Galería de Fotos</h2>
+                <p class="subtitulo">Un vistazo a los destinos que te esperan. Haz clic para verlos en grande.</p>
+
+                <div class="galeria-grid">
+                    <figure>
+                        <a href="img/galeria-1.jpg" target="_blank" title="Ver imagen en tamaño completo">
+                            <img src="img/galeria-1.jpg" alt="Playa de arena blanca y palmeras">
+                        </a>
+                        <figcaption>Playas del Caribe</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="img/galeria-2.jpg" target="_blank" title="Ver imagen en tamaño completo">
+                            <img src="img/galeria-2.jpg" alt="Lago de montaña rodeado de bosques">
+                        </a>
+                        <figcaption>Lagos de montaña</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="img/galeria-3.jpg" target="_blank" title="Ver imagen en tamaño completo">
+                            <img src="img/galeria-3.jpg" alt="Ciudad con arquitectura moderna al atardecer">
+                        </a>
+                        <figcaption>Exploración urbana</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="img/galeria-4.jpg" target="_blank" title="Ver imagen en tamaño completo">
+                            <img src="img/galeria-4.jpg" alt="Paisaje desértico con formaciones rocosas">
+                        </a>
+                        <figcaption>Paisajes desérticos</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="img/galeria-5.jpg" target="_blank" title="Ver imagen en tamaño completo">
+                            <img src="img/galeria-5.jpg" alt="Puente histórico en medio de la niebla">
+                        </a>
+                        <figcaption>Rutas con historia</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="img/galeria-6.jpg" target="_blank" title="Ver imagen en tamaño completo">
+                            <img src="img/galeria-6.jpg" alt="Valle verde con picos nevados al fondo">
+                        </a>
+                        <figcaption>Valles andinos</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="img/galeria-7.jpg" target="_blank" title="Ver imagen en tamaño completo">
+                            <img src="img/galeria-7.jpg" alt="Acantilados sobre el mar al atardecer">
+                        </a>
+                        <figcaption>Costa salvaje</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="img/galeria-8.jpg" target="_blank" title="Ver imagen en tamaño completo">
+                            <img src="img/galeria-8.jpg" alt="Silueta de viajero frente a montañas">
+                        </a>
+                        <figcaption>El llamado de la aventura</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== RESEÑAS ===== -->
+        <section id="resenas" class="seccion">
+            <div class="contenedor">
+                <h2>Reseñas de Nuestros Viajeros</h2>
+                <p class="subtitulo">Más de 10.000 viajeros felices ya vivieron su aventura con nosotros.</p>
+
+                <div class="resenas-grid">
+
+                    <article class="resena">
+                        <div class="resena-cabecera">
+                            <span class="avatar" aria-hidden="true">MF</span>
+                            <div>
+                                <h3>María Fernández</h3>
+                                <span class="estrellas" aria-label="Calificación: 5 de 5">★★★★★</span>
+                            </div>
+                        </div>
+                        <p>"Viajé con el paquete Paraíso Caribeño y fue espectacular. Todo estaba organizado al detalle: el hotel, los traslados y los paseos. Volvería a viajar con Aventura Global sin dudarlo."</p>
+                    </article>
+
+                    <article class="resena">
+                        <div class="resena-cabecera">
+                            <span class="avatar" aria-hidden="true">CG</span>
+                            <div>
+                                <h3>Carlos Gutiérrez</h3>
+                                <span class="estrellas" aria-label="Calificación: 4 de 5">★★★★☆</span>
+                            </div>
+                        </div>
+                        <p>"La Aventura Andina superó mis expectativas: los paisajes de Machu Picchu son inolvidables. El guía fue muy profesional y el itinerario perfecto. Solo me habría gustado un día más en Cusco."</p>
+                    </article>
+
+                    <article class="resena">
+                        <div class="resena-cabecera">
+                            <span class="avatar" aria-hidden="true">LR</span>
+                            <div>
+                                <h3>Laura Ramírez</h3>
+                                <span class="estrellas" aria-label="Calificación: 5 de 5">★★★★★</span>
+                            </div>
+                        </div>
+                        <p>"Hice el tour Europa Clásica con mi familia y fue un sueño hecho realidad. El equipo estuvo pendiente de nosotros en todo momento. ¡La mejor agencia de viajes que he conocido!"</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACTO ===== -->
+        <section id="contacto" class="seccion seccion-alt">
+            <div class="contenedor">
+                <h2>Contáctanos</h2>
+                <p class="subtitulo">Déjanos tus datos y un asesor te contactará para planear tu próximo viaje.</p>
+
+                <div class="contacto-grid">
+                    <div class="contacto-info">
+                        <h3>Información de contacto</h3>
+                        <ul class="contacto-lista">
+                            <li><strong>Teléfono:</strong> +57 601 234 5678</li>
+                            <li><strong>WhatsApp:</strong> +57 300 123 4567</li>
+                            <li><strong>Correo:</strong> hola@aventuraglobal.com</li>
+                            <li><strong>Dirección:</strong> Carrera 7 # 32-45, Bogotá, Colombia</li>
+                            <li><strong>Horario:</strong> Lunes a sábado, 8:00 a. m. - 7:00 p. m.</li>
+                        </ul>
+                    </div>
+
+                    <form class="formulario" action="#" method="post">
+                        <div class="campo">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+                        </div>
+                        <div class="campo">
+                            <label for="destino">Destino de interés</label>
+                            <select id="destino" name="destino">
+                                <option value="caribe">Paraíso Caribeño</option>
+                                <option value="andes">Aventura Andina</option>
+                                <option value="europa">Europa Clásica</option>
+                                <option value="otro">Otro destino</option>
+                            </select>
+                        </div>
+                        <div class="campo">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu viaje ideal..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-enviar">Enviar mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== PIE DE PÁGINA ===== -->
+    <footer class="pie">
+        <div class="contenedor">
+            <div class="pie-grid">
+                <div>
+                    <h3>Aventura Global</h3>
+                    <p>Tu agencia de viajes de confianza. Creamos experiencias únicas alrededor del mundo desde 2012.</p>
+                </div>
+                <div>
+                    <h3>Enlaces rápidos</h3>
+                    <ul class="pie-enlaces">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#resenas">Reseñas</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Síguenos</h3>
+                    <ul class="pie-enlaces">
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copy">&copy; 2026 Aventura Global. Todos los derechos reservados. Sitio web creado con fines educativos.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
